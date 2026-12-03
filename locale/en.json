@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Keyboard",
+    "description": "Adds a Keyboard page under Settings and a keymap service for other plugins. The page lists every shortcut the application knows: the built-in system commands with their current keys, fixed keys that features reserve, and shortcuts registered by plugins. Each row shows where it comes from (System or the owning plugin), where it works (anywhere, composer, left or right sidebar, chat, text fields, page, terminal), and which interface state it needs (no dialog, dialog open, settings open, menu open); system and plugin shortcuts can be rebound there. Chord sequences work like VS Code: press Alt+L then B to toggle the left sidebar, or Alt+L then C to open the keyboard settings; a floating hint shows the pending prefix and the available next keys, Escape cancels, and the wait is configurable. Plugin scopes can be changed per action. Bindings for plugin actions are stored in this browser's local storage; system bindings stay in the application's own shortcut store. Turning the plugin off removes the page, the chord engine, and the keymap service; system shortcuts keep working."
+  }
+}
